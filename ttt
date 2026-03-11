@@ -1,0 +1,73 @@
+git --version
+git config --global user.name "Kavana55"
+git config --global user.email "kavanan878@gmail.com"
+git config --list
+mkdir lab5
+cd lab5
+git init
+ls -a
+git status
+touch file1.txt
+echo "hello" >file1.txt
+ls
+cat file1.txt
+git add .
+git commit -m "initial commit"
+git log
+git remote add origin https link
+git branch -m master
+git push -u origin master
+git clone "https link"
+git reset --soft
+
+
+git config --global user.name "Kavana55"
+git config --global user.email "kavanan878@gmail.com"
+mkdir merge-conflict
+cd merge-conflict
+git init
+git branch
+
+echo "content of master" >merge.txt
+git add .
+git commit -m "initial commit of master"
+
+git checkout -b branchA
+echo "content of branchA" >merge.txt
+git add .
+git commit -am "commit of branchA"
+
+git checkout master
+git checkout -b branchB
+echo "content of branchB" >merge.txt
+git add .
+git commit -am "commit of branchB"
+
+git checkout master
+git merge branchA
+git merge branchB
+
+echo "content of branchA and branchB" >merge.txt
+git add .
+git commit -m "merge conflict resolved"
+
+sudo apt update
+sudo apt install openjdk-21-jdk -y
+wget https://get.jenkins.io/war-stable/latest/jenkins.war
+java -jar jenkins.war --httpPort=8086
+in google localhost:8086
+put pasword
+
+open another terminal
+sudo apt update
+sudo apt install snapd -y
+sudo snap install ngrok
+ngrok version
+in google login
+copypaste link in terminal
+ngrok http 8086
+link till dev copy
+goto github acc jenkins-simple-setting-webhook-add-url-dev/github-webhook/
+content-application json
+go to jenkins-config-trigger-tick github-save
+gh acc addfile-commitchange-go to jenkins
